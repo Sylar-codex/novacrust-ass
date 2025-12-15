@@ -1,0 +1,159 @@
+<html>
+  <head>
+    <meta charset='UTF-8' />
+    <meta name='viewport' content='width=device-width, initial-scale=1.0' />
+    <title>Welcome to Novacrust</title>
+    <style>
+      @import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700&display=swap');
+
+      body {
+        font-family: 'Plus Jakarta Sans', sans-serif;
+        margin: 0;
+        padding: 20px;
+        background-color: #f4f4f4;
+      }
+
+      table {
+        width: 100%;
+        max-width: 600px;
+        margin: 20px auto;
+        background: #ffffff;
+        border-radius: 20px;
+        box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.1);
+        border-collapse: collapse;
+        overflow: hidden;
+      }
+
+      td {
+        padding: 20px;
+        text-align: left;
+      }
+
+      .header {
+        background-color: #171717 !important;
+        text-align: center;
+        padding: 20px;
+      }
+
+      .header h1 {
+        margin: 0;
+        font-size: 24px;
+        font-weight: 700;
+        color: #ffffff;
+      }
+
+      .content-img {
+        text-align: center;
+        margin-bottom: 20px;
+      }
+
+      .content-img img {
+        max-width: 100%;
+        height: auto;
+      }
+
+      h2 {
+        margin: 0 0 15px;
+        color: #424242;
+        font-size: 20px;
+        text-decoration: underline;
+        text-align: center;
+      }
+
+      h4 {
+        margin: 20px 0 5px;
+        color: #171717;
+        font-size: 18px;
+        font-weight: 600;
+      }
+
+      h6 {
+        margin: 15px 0;
+        color: #424242;
+        font-size: 14px;
+        font-weight: 600;
+      }
+
+      p {
+        margin: 20px 0;
+        color: #424242;
+        font-size: 14px;
+        line-height: 1.5;
+      }
+
+      .footer {
+        text-align: center;
+        padding: 20px;
+      }
+
+      .footer p {
+        margin: 0;
+        font-size: 14px;
+        color: #171717;
+      }
+
+      .signature {
+        margin-top: 40px;
+      }
+
+      .signature h6 {
+        margin: 10px 0;
+        font-size: 16px;
+        font-weight: 600;
+        color: #171717;
+      }
+    </style>
+  </head>
+  <body>
+    <table>
+      <!-- Header -->
+      <tr>
+        <td class='header'>
+          <h1>Novacrust</h1>
+        </td>
+      </tr>
+
+      <!-- Content -->
+      <tr>
+        <td>
+          <div width='100%'>
+            <tr>
+              <td>
+                <h2>Credit</h2>
+                <h4>Dear {{firstName}},</h4>
+                <p>
+                  Your Account has been credited with
+                  {{amount}},
+                </p>
+
+                <h6>You now have {{total_balance}}</h6>
+                <p
+                  style='
+                    font-size: 20px;
+                    font-weight: 700;
+                    color: #424242;
+                    letter-spacing: 5px;
+                  '
+                >
+                  <strong>{{param}}</strong>
+                </p>
+
+                <div class='signature'>
+                  <h6>Best Regards,</h6>
+                  <h6>Novacrust</h6>
+                </div>
+              </td>
+            </tr>
+          </div>
+        </td>
+      </tr>
+
+      <!-- Footer -->
+      <tr>
+        <td class='footer'>
+          <p>&copy; 2025 Novacrust. All Rights Reserved.</p>
+        </td>
+      </tr>
+    </table>
+  </body>
+</html>
